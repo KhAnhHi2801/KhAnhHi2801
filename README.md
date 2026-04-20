@@ -1,4 +1,4 @@
-<h1 align="center">✨ Hi there, I'm Nguyễn Thị Khánh ✨</h1>
+<h1 align="center">✨ Nguyễn Thị Khánh ✨</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-stack+Developer;Shopify+Ecosystem+Engineer;Product-oriented+Builder;AI+Workflow+Enthusiast" alt="Typing SVG" />
